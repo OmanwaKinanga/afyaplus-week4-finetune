@@ -2,8 +2,11 @@ venv/
 __pycache__/
 *.pyc
 .env
-index/
-*.pt
+outputs/
+afyaplus-lora/
+afyaplus-merged/
+unsloth_compiled_cache/
+*.safetensors
 *.bin
-node_modules/
+*.pt
 .DS_Store

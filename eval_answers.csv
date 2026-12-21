@@ -1,0 +1,138 @@
+qid,question,reference,base_answer,ft_answer
+1,What payment methods do you accept?,"We accept SHA, approved private insurance, M-Pesa and debit or credit cards. Cash notes are not accepted at most clinics for security reasons.","At AfyaPlus Health clinics in Kenya, we accept various payment methods to ensure that our patients have convenient options. 
+
+We accept:
+
+1. Cash payments: You can pay for our services using Kenyan shillings.
+2. Mobile money: We accept M-Pesa, Airtel Money, and other popular mobile money services.
+3. Bank transfers: You can also pay for our services using bank transfers to our designated bank accounts.
+4. National Hospital Insurance Fund (NHIF) and other insurance schemes: We are registered with NHIF and other insurance providers, so you can use your insurance cover to pay for our services.
+5. Self-service kiosks: We have self-service kiosks at our clinics where you can pay for our services using your mobile money or card.
+
+Please note that we may require identification and proof of payment for our services. If you have any questions or concerns about payment, feel free to ask our staff for assistance.","We accept M-Pesa, Airtel Money, Equitel, Huduma Kenya, cash and SHA payments. You can also pay at the front desk or through the app."
+2,Can students get SHA cover?,"Students can be covered as dependants under their parent's household registration if they meet the SHA dependant rules, or register as their own household. Check the options on sha.go.ke or *147#.","In Kenya, students can get the National Hospital Insurance Fund (NHIF) cover, which is similar to SHA cover. However, the specific requirements and eligibility criteria may vary. 
+
+To confirm, I would recommend checking with the relevant authorities or the AfyaPlus Health team for the most up-to-date information on student eligibility for NHIF or SHA cover.","Yes, students are eligible for SHA cover. They need to register with the SHA and provide their student ID number."
+3,Where is the nearest AfyaPlus clinic?,"Open the app or portal and tap 'Find a clinic' to see the nearest clinics with directions and opening hours. On USSD, choose 'Clinic locations' and enter your county.","To find the nearest AfyaPlus clinic, I can guide you through a few options. 
+
+1. **Use our Clinic Locator Tool**: You can visit our website and use our clinic locator tool. This tool will help you find the nearest clinic based on your location. Simply enter your city or zip code, and you'll get a list of nearby clinics along with their addresses and contact information.
+
+2. **Check our Website**: You can also visit our website and look for the ""Clinics"" or ""Locations"" section. This section usually has a map or a list of our clinics across different locations.
+
+3. **Call our Customer Service**: If you're unable to find the information online, you can call our customer service number. They'll be happy to assist you in finding the nearest clinic.
+
+4. **Use Google Maps**: You can also use Google Maps to search for AfyaPlus clinics near your location. Simply type ""AfyaPlus clinics near me"" or ""AfyaPlus","You can find the nearest clinic on the AfyaPlus app or website, or by calling 1199. You can also ask a neighbour or local shopkeeper for directions."
+4,Can I walk in without an appointment?,"Yes, walk-ins are accepted, but booked patients are seen first, so waiting times can be longer. Booking a slot in the app or by USSD is the quickest way to be seen.","At AfyaPlus Health clinics in Kenya, we have both walk-in and appointment-based services. However, to ensure we can attend to you promptly, I recommend calling us ahead of time to check our availability and schedule an appointment if possible.
+
+If you do decide to walk in, please be aware that you might experience a slight delay in being seen by a healthcare provider. This is because we prioritize patients who have scheduled appointments.
+
+If you're experiencing a medical emergency, please call 999 or 112 for immediate assistance or visit the nearest emergency department.","Yes, walk-in services are available at all clinics. You can arrive without an appointment and be seen on a first-come, first-served basis. However, booking in advance helps you get seen sooner."
+5,How long will I wait at the clinic?,Booked patients are usually called within 30 minutes of their slot time. You can check the live queue position in the app under 'My Appointments'. Walk-in waiting times depend on how busy the clinic is.,"I'd be happy to help you estimate your wait time. However, please note that wait times can vary depending on several factors such as the number of patients, the complexity of the cases, and the availability of healthcare providers.
+
+That being said, AfyaPlus clinics typically have a efficient system in place to manage patient flow. You can expect to wait anywhere from 15 to 60 minutes, depending on the specific clinic and the time of day.
+
+To give you a better estimate, I can offer the following options:
+
+1. **Online Registration**: You can register online in advance, which will help reduce your wait time. Please visit our website and follow the registration process.
+2. **Call Ahead**: If you have a specific appointment or need to inquire about wait times, you can call the clinic ahead of time to get an estimate of the wait time.
+3. **Arrive Early**: If you're planning to visit the clinic in person, arriving early will give you a better chance of being","You will be seen within 30 minutes of your booked time. If you arrive early, you will be given a number and asked to wait in the waiting area. If you are late, you will be seen as soon as possible, but you may be asked to wait longer."
+6,Can I get a reminder for my child's next vaccine?,"Yes. When your child is added as a dependant, AfyaPlus sends SMS reminders before each vaccine due date in the Kenya schedule. Check 'Profile > Notifications' to make sure reminders are on. AfyaPlus gives non-diagnostic guidance only; a qualified health provider makes all clinical decisions.","I can help you with that. To get a reminder for your child's next vaccine, I'll need to access their vaccination record. Can you please provide me with their name and date of birth, as well as the type of vaccine they're due for (e.g. MMR, DTaP, etc.)? This will help me check their vaccination schedule and send you a reminder when the next dose is due.
+
+Also, please note that as a Health Operations Assistant, I don't have direct access to patient records. I'll need to guide you on how to access the information or contact the clinic directly to request the reminder.
+
+If you're unable to access the clinic's system, you can also contact the clinic directly to request a reminder. They'll be able to check the vaccination schedule and send you a reminder when the next dose is due.","Yes, you can request a reminder for your child's next vaccine through the AfyaPlus app or USSD. You can also ask the front desk to check the child's records."
+7,Can I give consent for research using my data?,"Yes, research participation is optional. You can opt in or out under 'Profile > Consents'. Your care will not be affected by your choice.","As a patient, you have the right to control your personal data, including your health information. However, AfyaPlus has a strict policy on data privacy and confidentiality.
+
+To give consent for research using your data, you would need to sign a separate consent form, which would be reviewed and approved by our Institutional Review Board (IRB). This form would explain the purpose of the research, how your data would be used, and any potential risks or benefits.
+
+Before signing any consent form, I would recommend discussing the following with our data protection officer:
+
+1. What specific data would be used for the research?
+2. How would your data be anonymized or de-identified?
+3. Who would have access to your data, and what would be done to protect it?
+4. What would happen to your data after the research is completed?
+
+Once you have all the necessary information, you can decide whether to give consent for your data to be used in research. If you have any questions or concerns","Yes, you can give consent for research using your data. You will be asked to opt-in for each study and can withdraw consent at any time. You will be told the purpose of the study, what data will be used and how it will be kept confidential."
+8,Can I request a female clinician?,"Yes. Add the request in the special requirements box when booking, or tell the front desk on arrival. We will do our best to accommodate it based on who is on duty.","Yes, you can request a female clinician. However, please note that our clinic's availability of female clinicians may vary depending on the current staff and their schedules.
+
+If you would like to request a female clinician, I can try to accommodate your request. Can you please confirm your appointment time and date so I can check the availability of our female clinicians?","Yes, you can request a female clinician. Please select 'Female clinician' in the 'Clinician preference' option when booking an appointment."
+9,Do you use my data to train AI?,Patient data is not used to train AI models without consent and proper anonymisation. Any data used for improving services has personal identifiers removed in line with the Data Protection Act 2019.,"As a Health Operations Assistant for AfyaPlus clinics in Kenya, I am committed to maintaining the confidentiality and security of your personal data. 
+
+AfyaPlus, as a healthcare provider, is subject to data protection regulations, including the General Data Protection Regulation (GDPR) and the Kenya Data Protection Act. We only collect and process your data for the purposes of providing healthcare services, improving our services, and ensuring compliance with regulatory requirements.
+
+Regarding the use of your data for training AI, I can assure you that AfyaPlus does not engage in any activities that involve the use of your personal data for training AI models without your explicit consent. If you have any concerns or questions about how your data is used, I would be happy to provide you with more information.
+
+However, I must inform you that AfyaPlus may use anonymized and aggregated data for research and quality improvement purposes, which may involve the use of AI models. This is done to improve our services, identify trends, and optimize patient","AfyaPlus uses your data to improve our services, but we do not sell or share it with third parties for AI training. You can opt out of data sharing in your profile settings."
+10,What is primary health care?,"Primary health care is the first level of care, close to where people live. Under the Primary Health Care Act 2023 it covers community services, dispensaries and health centres, with a focus on prevention and early treatment.","Primary health care (PHC) is the first level of contact between a patient and the healthcare system. It involves providing essential, accessible, and comprehensive health services to individuals and communities, focusing on prevention, promotion, and treatment of various health conditions.
+
+In the context of AfyaPlus Health clinics in Kenya, primary health care includes a range of services such as:
+
+1. Routine check-ups and health screenings
+2. Vaccinations and immunizations
+3. Treatment of common illnesses like malaria, diarrhea, and respiratory infections
+4. Management of chronic conditions like hypertension and diabetes
+5. Family planning and reproductive health services
+6. Maternal and child health care
+7. Mental health support
+8. Health education and promotion
+
+The World Health Organization (WHO) defines primary health care as ""essential health care based on practical, scientifically sound, and socially acceptable methods, and technology made universally accessible to individuals and families in a way that meets their needs and is sustainable according to their financial means.""","Primary health care is the first level of health care that people receive. It is the front door to the health system, providing essential services such as routine check-ups, vaccinations, family planning, maternal and child health, and management of common illnesses. It is the foundation of the health system and helps prevent illness and promotes health."
+11,"My child needs to see a doctor, can I book as the parent?","Yes. Add your child as a dependant under 'Profile > Add dependant', then book the appointment in their name. A parent or guardian must accompany children under 18 to the visit.","As a parent, you can definitely book an appointment for your child. To do this, you can call the clinic directly or visit our website to schedule an appointment online. If you're not sure about the availability of a specific doctor or time slot, I can also check for you.
+
+Before we proceed, could you please provide me with your child's age and any relevant medical information you'd like to share? This will help me to find a suitable appointment time and doctor for your child.
+
+Also, please note that as a parent, you'll need to provide consent for your child's treatment and any necessary medical procedures. Our clinic will ensure that all necessary consent forms are completed before any treatment is provided.","Yes, you can book an appointment for your child. You will need to provide their details, including their date of birth and ID number, and you will receive a confirmation SMS with the appointment details."
+12,How do I download my lab results as PDF?,"Open 'My Records > Lab results', select the result and tap 'Download PDF'. The file is saved to your phone. Keep it private and do not share it on public groups.","To download your lab results as a PDF, you can follow these steps:
+
+1. Log in to your AfyaPlus Health patient portal or mobile app.
+2. Click on the ""My Health"" or ""My Records"" section.
+3. Select the lab results you want to download.
+4. Look for the ""Download"" or ""Print"" option, usually represented by a PDF icon or a button with a downward arrow.
+5. Click on the ""Download"" or ""Print"" option to save your lab results as a PDF file.
+
+If you're having trouble finding the option or need help with the process, you can contact our support team or visit the clinic where you received the lab results. They can assist you in accessing and downloading your records.
+
+Remember to always keep your login credentials secure and follow our data privacy guidelines to protect your personal information.",Go to 'Profile > Lab Results > Download PDF'. You can also ask the front desk to print them for you.
+13,What is SHA?,"SHA is the Social Health Authority, set up under the Social Health Insurance Act 2023. It replaced NHIF from October 2024 and manages three funds: the Primary Healthcare Fund, the Social Health Insurance Fund (SHIF) and the Emergency, Chronic and Critical Illness Fund.","In Kenya, SHA stands for the National Hospital Insurance Fund (NHIF) Scheme for the Self-Employed and Artisans. It's a health insurance scheme that provides medical coverage to individuals who are self-employed or artisans. 
+
+As an AfyaPlus Health operations assistant, I can help facilitate the registration and claims process for SHA-covered patients. If a patient has SHA coverage, we can assist them in verifying their coverage and ensuring that their claims are processed correctly.","SHA is the Kenya Shilling Health Act, which provides health insurance to all Kenyans. It is managed by the Kenya Health Shakti Agency. AfyaPlus clinics accept SHA cards for payment."
+14,Can I get a refund if I paid cash but had SHA?,"If your SHA status was active on the day but the visit was billed as cash in error, ask the front desk to review it within 7 days. They will correct the bill and arrange a refund to your M-Pesa.","If you paid cash but had SHA (Swaziland Health Assurance) cover, you may be eligible for a refund. However, this would depend on the specific policies and procedures of AfyaPlus Health.
+
+To process a refund, you would need to provide proof of your SHA cover and the payment you made. I would recommend speaking with our customer service or billing department to discuss your options and determine the next steps.
+
+Please note that refunds are typically processed in accordance with our policies and procedures, and may take some time to complete.","Yes, you can get a refund if you paid cash but had SHA. The SHA reimbursement is credited back to your account."
+15,What is the Primary Healthcare Fund?,"The Primary Healthcare Fund is one of the three SHA funds. It pays for services at community, dispensary and health centre level, so registered members can get primary care without paying at the point of service.","The Primary Healthcare Fund, also known as the Community Health Fund (CHF) or the Community Health Services Fund (CHSF), is a financing mechanism in Kenya that supports the delivery of primary healthcare services, particularly in rural and underserved areas.
+
+The fund is designed to provide financial protection to vulnerable populations, including the poor and those living in hard-to-reach areas, by covering a portion of their healthcare costs. It is often used in conjunction with other health insurance schemes, such as the National Hospital Insurance Fund (NHIF) or the Community Health Fund (CHF).
+
+In the context of AfyaPlus, we work with the Primary Healthcare Fund to provide accessible and affordable healthcare services to our clients, particularly those who may not have the means to pay for healthcare services out-of-pocket.","The Primary Healthcare Fund is a government fund that pays for primary healthcare services at community health units and dispensaries. It covers services such as immunisation, antenatal care, family planning and community health promotion."
+16,Can a hospital refuse to treat someone in an emergency because they have no money?,"No. Under section 7 of the Health Act 2017, every person has the right to emergency medical treatment, and a facility should not refuse emergency treatment or demand payment before giving it. AfyaPlus gives non-diagnostic guidance only; a qualified health provider makes all clinical decisions.","In Kenya, the Emergency Medical Treatment and Active Labor Act (EMTALA) requires that hospitals provide emergency care to anyone who needs it, regardless of their ability to pay. This means that a hospital cannot refuse to treat someone in an emergency because they have no money.
+
+However, if the person is unable to pay for the treatment, the hospital may ask for a deposit or payment plan to cover the costs. But they must still provide the necessary emergency care.
+
+If you or someone you know is experiencing a medical emergency, please call 999 or 112 for assistance, or go to the nearest emergency department.","No. In Kenya, the Emergency Medical Treatment and Active Labour Care Act 2022 requires all public and private health facilities to provide emergency care without asking for payment. You must be treated as soon as possible, even if you cannot pay."
+17,The USSD session ended before I finished booking.,"USSD sessions time out after a short period. Dial the code again and continue; if your booking was not completed, you will not get a confirmation SMS. You can then try again.","Don't worry, it can be frustrating when the USSD session ends unexpectedly. To resume booking your appointment, you can try the following:
+
+1. Check if you have any remaining balance on your phone to ensure you can complete the booking.
+2. Restart the USSD session by dialing the AfyaPlus USSD code (usually *222#) and follow the prompts again.
+3. If you're still having issues, you can visit the nearest AfyaPlus clinic or contact our customer support team for assistance.
+
+If you need help with anything else, feel free to ask.",You can restart the USSD session by dialling *147# and following the prompts.
+18,What are your opening hours?,"AfyaPlus outpatient clinics are open Monday to Friday 8:00am to 5:00pm and Saturday 8:00am to 1:00pm. Emergency cases are never turned away; for emergencies after hours call 999 or 112, or go to the nearest hospital emergency department.","Our clinic's opening hours are from 8:00 AM to 5:00 PM, Monday to Friday. We are also open on Saturdays from 8:00 AM to 1:00 PM. If you need to visit us outside of these hours, please call us in advance to make arrangements.
+
+Additionally, we have extended hours at our satellite clinics, which are:
+
+- Clinic A: 7:00 AM to 6:00 PM, Monday to Friday
+- Clinic B: 8:00 AM to 5:00 PM, Monday to Friday, and 8:00 AM to 1:00 PM on Saturdays
+
+Please note that these hours may be subject to change, so it's always best to call us or check our website for the most up-to-date information.","AfyaPlus clinics are open from 8am to 8pm, Monday to Sunday. You can book online or by USSD, or call the front desk for same-day appointments."
+19,Can I book a follow-up appointment?,"Yes. If your clinician asked for a follow-up, book it in 'My Appointments > Book follow-up', which links it to your last visit. You can also ask the front desk to book it before you leave.","To book a follow-up appointment, I'll need to know a few details. Can you please provide me with the name of the patient and the date of their last visit or appointment? Additionally, what is the reason for the follow-up appointment? This will help me to check the patient's file and schedule the appointment accordingly.
+
+Also, please note that if the patient has a SHA (National Hospital Insurance Fund) cover, I'll need to check their cover status and ensure that the appointment is scheduled within their cover period.
+
+Once I have this information, I can assist you in booking the follow-up appointment.","Yes, you can book a follow-up appointment for the same visit type, such as a repeat consultation or a review. You will need the same visit code and the same clinician if possible."
+20,Do community health promoters get paid?,"Under the Primary Health Care Act 2023 and current government policy, CHPs receive a monthly stipend shared between the national and county governments.","In the AfyaPlus Health system, community health promoters are indeed paid for their services. They play a vital role in promoting health education, community outreach, and support within the communities they serve.
+
+As part of our operations, community health promoters are compensated for their time and efforts in conducting home visits, providing health education, and facilitating referrals to our clinics. Their remuneration is an essential aspect of our community-based health services.
+
+If you have any further questions or concerns regarding community health promoter compensation or any other operational matters, please don't hesitate to reach out.","Yes, community health promoters are paid for their services. They receive a monthly stipend from the government, and in some areas, they also receive a small allowance from the community."

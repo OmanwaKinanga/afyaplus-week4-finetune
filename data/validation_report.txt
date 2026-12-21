@@ -1,0 +1,18 @@
+AfyaPlus dataset validation report
+==================================
+Examples: 200
+Errors: 0
+Approx tokens per example: min 147, max 211, mean 171
+Allowed token range: 20-1024
+Examples per category:
+  emergency: 30
+  system_access: 25
+  maternal_child: 30
+  appointments: 35
+  insurance: 30
+  privacy: 30
+  community_referral: 20
+Split (80/10/10):
+  train: 160
+  val: 20
+  test: 20

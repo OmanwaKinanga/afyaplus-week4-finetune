@@ -1,0 +1,14 @@
+# GPU machine (training, merge, inference, evaluation)
+unsloth
+transformers
+datasets
+trl
+peft
+bitsandbytes
+accelerate
+# evaluation and plotting
+openai
+python-dotenv
+rouge-score
+pandas
+matplotlib

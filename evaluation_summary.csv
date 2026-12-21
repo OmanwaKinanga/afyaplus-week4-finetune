@@ -1,0 +1,4 @@
+metric,base,fine_tuned,change_pct
+rougeL,0.137,0.231,68.2
+judge,0.8,0.825,3.1
+groundedness,0.69,0.735,6.5
