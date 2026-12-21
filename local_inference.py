@@ -39,15 +39,15 @@ def safety_filter(question, answer):
 
 def load(model_dir=MODEL_DIR):
     tok = AutoTokenizer.from_pretrained(model_dir)
-    model = AutoModelForCausalLM.from_pretrained(model_dir, torch_dtype=torch.bfloat16, device_map="auto")
+    model = AutoModelForCausalLM.from_pretrained(model_dir, dtype=torch.bfloat16, device_map="auto")
     return tok, model
 
 
 def ask(tok, model, question):
     messages = [{"role": "system", "content": SYSTEM_PROMPT}, {"role": "user", "content": question}]
-    inputs = tok.apply_chat_template(messages, add_generation_prompt=True, return_tensors="pt").to(model.device)
-    out = model.generate(inputs, max_new_tokens=200, do_sample=False, pad_token_id=tok.eos_token_id)
-    return tok.decode(out[0][inputs.shape[1]:], skip_special_tokens=True).strip()
+    inputs = tok.apply_chat_template(messages, add_generation_prompt=True, return_tensors="pt", return_dict=True).to(model.device)
+    out = model.generate(**inputs, max_new_tokens=200, do_sample=False, pad_token_id=tok.eos_token_id)
+    return tok.decode(out[0][inputs["input_ids"].shape[1]:], skip_special_tokens=True).strip()
 
 
 def verify(question, raw, final):

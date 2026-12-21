@@ -47,9 +47,9 @@ def generate_answers(model_path, questions):
     answers = []
     for i, q in enumerate(questions, 1):
         msgs = [{"role": "system", "content": SYSTEM_PROMPT}, {"role": "user", "content": q}]
-        inputs = tok.apply_chat_template(msgs, add_generation_prompt=True, return_tensors="pt").to(model.device)
-        out = model.generate(inputs, max_new_tokens=200, do_sample=False, pad_token_id=tok.eos_token_id)
-        answers.append(tok.decode(out[0][inputs.shape[1]:], skip_special_tokens=True).strip())
+        inputs = tok.apply_chat_template(msgs, add_generation_prompt=True, return_tensors="pt", return_dict=True).to(model.device)
+        out = model.generate(**inputs, max_new_tokens=200, do_sample=False, pad_token_id=tok.eos_token_id)
+        answers.append(tok.decode(out[0][inputs["input_ids"].shape[1]:], skip_special_tokens=True).strip())
         print(f"  {model_path}: {i}/{len(questions)}")
     del model
     gc.collect()
