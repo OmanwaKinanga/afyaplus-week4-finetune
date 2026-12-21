@@ -9,36 +9,22 @@ fine-tuned model with the base model on 20 held-out test questions.
 The assistant handles operations only. It never diagnoses or gives medicine doses, and it sends
 emergencies to 999 / 112 or the nearest facility.
 
-**GPU provider:** the brief names Nebius, but I trained on a rented **Vast.ai** GPU (RTX 4090, 24 GB)
-because it was cheaper. The scripts are the same on any CUDA GPU.
+I trained on a rented Vast.ai GPU (RTX 4090, 24 GB) instead of Nebius because it was cheaper. The scripts are the same on any CUDA GPU.
 
 ## Project structure
-```
-afyaplus-week4-finetune/
-├── data/
-│   ├── afyaplus_curated.jsonl   # 200 curated examples with category and source
-│   ├── train.jsonl              # 160 examples (80%)
-│   ├── val.jsonl                # 20 examples (10%)
-│   ├── test.jsonl               # 20 examples (10%)
-│   └── validation_report.txt    # 0 errors, token ranges, split counts
-├── prompts.py                   # system prompt, disclaimer, base model name
-├── data_prep.py                 # validates and splits the dataset
-├── fine_tune.py                 # QLoRA training (GPU)
-├── plot_loss.py                 # loss curve + diagnosis from trainer_state.json
-├── merge_model.py               # merges the LoRA adapter into the full model (GPU)
-├── local_inference.py           # chat with the merged model + safety filter + 5 sample answers
-├── evaluate_models.py           # base vs fine-tuned on all 20 test questions
-├── curation_note.md             # 300-word dataset curation note
-├── memo.md                      # one-page stakeholder memo
-├── evaluation_report.md         # training diagnosis, results, per-question breakdown
-├── trainer_state.json           # training log (after training)
-├── training_info.json           # GPU, training minutes, steps (after training)
-├── loss_curve.png               # training and validation loss (after training)
-├── sample_responses.md          # 5 inference samples with verification gate
-├── eval_answers.csv             # raw answers from both models
-├── comparison_results.csv       # per-question scores for both models
-└── evaluation_summary.csv       # average scores and % change
-```
+- `data/` - the 200 examples and the train, val and test splits
+- `prompts.py` - system prompt and base model name
+- `data_prep.py` - checks and splits the dataset
+- `fine_tune.py` - QLoRA training (GPU)
+- `plot_loss.py` - draws the loss curve
+- `merge_model.py` - merges the LoRA adapter into the model (GPU)
+- `local_inference.py` - chat with the model and make 5 sample answers
+- `evaluate_models.py` - base vs fine-tuned on the 20 test questions
+- `curation_note.md` - dataset curation note
+- `memo.md` - stakeholder memo
+- `evaluation_report.md` - training results and per-question breakdown
+- `trainer_state.json`, `training_info.json`, `loss_curve.png` - training outputs
+- `sample_responses.md`, `eval_answers.csv`, `comparison_results.csv`, `evaluation_summary.csv` - evaluation outputs
 
 ## Dataset
 - 200 examples in 7 categories: appointments (35), insurance/SHA (30), emergency (30),
@@ -76,14 +62,14 @@ cat data/validation_report.txt
 ```
 
 ### Part B - On the Vast.ai GPU
-1. On https://cloud.vast.ai pick the **PyTorch (Vast)** template, set the disk to **60 GB**, choose an **RTX 4090** and click **Rent**.
-2. When the instance is **Running**, click **Open** to open Jupyter.
+1. On https://cloud.vast.ai pick the PyTorch (Vast) template, set the disk to 60 GB, choose an RTX 4090 and click Rent.
+2. When the instance is Running, click Open to open Jupyter.
 3. On my PC, pack the project:
 ```
 cd afyaplus-week4-finetune
-tar czf ~/Downloads/week4.tgz --exclude=.git --exclude=venv .
+tar czf /home/omanwa/Downloads/week4.tgz --exclude=.git --exclude=venv .
 ```
-4. In Jupyter, click the **Upload** icon and upload `week4.tgz`. Then open **File > New > Terminal** and run:
+4. In Jupyter, click the Upload icon and upload `week4.tgz`. Then open File > New > Terminal and run:
 ```
 cd /workspace
 mkdir afyaplus-finetune
@@ -97,13 +83,13 @@ python3 evaluate_models.py
 python3 plot_loss.py
 tar czf results.tgz trainer_state.json training_info.json loss_curve.png sample_responses.md eval_answers.csv comparison_results.csv evaluation_summary.csv
 ```
-5. In the Jupyter file list, right-click `results.tgz` and choose **Download**.
-6. **Destroy the instance** on the Instances page (bin icon) so it stops billing.
+5. In the Jupyter file list, right-click `results.tgz` and choose Download.
+6. Destroy the instance on the Instances page (bin icon) so it stops billing.
 
 ### Part C - Back on my PC: AI judge
 The Vast server I used was in a region OpenAI blocks, so the judge step ran on my PC using the saved answers:
 ```
-tar xzf ~/Downloads/results.tgz
+tar xzf /home/omanwa/Downloads/results.tgz
 python3 -m venv venv
 source venv/bin/activate
 pip install pandas rouge-score openai python-dotenv matplotlib
@@ -128,8 +114,3 @@ Type a question, or `quit` to stop.
 
 Training: validation loss fell from 2.672 to 0.469 (healthy, no overfitting). GPU cost of the run: $1.21 on Vast.ai.
 Details are in `evaluation_report.md`, `memo.md`, `comparison_results.csv` and `sample_responses.md`.
-
-## Disclaimer
-This is a student project. AfyaPlus gives non-diagnostic guidance only; a qualified health provider
-makes all clinical decisions. The model must not be used to diagnose, prescribe or replace emergency
-services. In an emergency call 999 or 112.

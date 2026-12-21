@@ -19,7 +19,7 @@ from prompts import BASE_MODEL
 
 # Hyperparameters and why they were chosen
 MAX_SEQ_LENGTH = 1024   # longest example is far below this, so nothing gets cut off
-LORA_R = 16             # adapter rank: enough capacity for style + domain facts, still small (~40M params)
+LORA_R = 16             # adapter rank: enough capacity for style + domain facts, still small (about 40M params)
 LORA_ALPHA = 16         # alpha = r keeps the update scale at 1.0, the usual safe default
 LORA_DROPOUT = 0        # small dataset trains for few steps; Unsloth is fastest with dropout 0
 TARGET_MODULES = ["q_proj", "k_proj", "v_proj", "o_proj",   # attention layers

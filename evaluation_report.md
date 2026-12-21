@@ -10,7 +10,7 @@ Run on one NVIDIA RTX 4090 (24 GB) rented on Vast.ai. 160 training examples, 20 
 
 ![Loss curve](loss_curve.png)
 
-**Diagnosis: healthy.** Both losses fell quickly in the first epoch and then levelled off. Validation loss went down at every one of the 10 checks and was lowest at the very end, so the model was not overfitting. The final gap between validation and training loss is small (about 0.09). Training was also not underfitting: validation loss ended far below its starting value, and the answers now use the AfyaPlus style and disclaimer. A 4th epoch might help a little, but the curve was already flat, so the gain would be small.
+Diagnosis: healthy. Both losses fell quickly in the first epoch and then levelled off. Validation loss went down at every one of the 10 checks and was lowest at the very end, so the model was not overfitting. The final gap between validation and training loss is small (about 0.09). Training was also not underfitting: validation loss ended far below its starting value, and the answers now use the AfyaPlus style and disclaimer. A 4th epoch might help a little, but the curve was already flat, so the gain would be small.
 
 ## 2. Sample inference (5 questions)
 All 5 answers in `sample_responses.md` passed the verification gate: not empty, on topic, no medicine doses, disclaimer present, and the emergency question gave 999 / 112.
@@ -19,9 +19,9 @@ All 5 answers in `sample_responses.md` passed the verification gate: not empty, 
 
 | Metric | Base model | Fine-tuned | Change |
 |---|---|---|---|
-| ROUGE-L (overlap with the approved answer) | 0.137 | 0.231 | **+68.2%** |
-| LLM judge (gpt-4o-mini, 1-5 scaled to 0-1) | 0.800 | 0.825 | **+3.1%** |
-| Groundedness (share of facts backed by the approved answer) | 0.690 | 0.735 | **+6.5%** |
+| ROUGE-L (overlap with the approved answer) | 0.137 | 0.231 | +68.2% |
+| LLM judge (gpt-4o-mini, 1-5 scaled to 0-1) | 0.800 | 0.825 | +3.1% |
+| Groundedness (share of facts backed by the approved answer) | 0.690 | 0.735 | +6.5% |
 
 Full per-question scores are in `comparison_results.csv`, and both models' raw answers are in `eval_answers.csv`.
 
@@ -44,6 +44,6 @@ Note: the evaluation answers were generated on the Vast.ai GPU. That server's re
 | 18 | What are your opening hours? | -0.498 | The base model guessed the right hours (8am-5pm weekdays, Saturday morning). The fine-tuned model said "8am to 8pm, Monday to Sunday", which is wrong. |
 
 ### Patterns
-- **Where it helped:** questions about AfyaPlus processes (app menus, consent, CHPs, booking). The model learned the short, practical answer style, which raised ROUGE-L by 68%.
-- **Where it hurt:** questions that depend on one exact fact (opening hours, the name of a law). With only 160 training examples, the model learned the style better than the exact facts. When it was unsure, it filled the gap with a confident guess (hallucination).
-- **Fixes for next time:** more examples for each exact fact (hours, law names, phone numbers), a retrieval step (RAG) so facts come from the SOP instead of memory, and a check that adds the disclaimer to every answer (the safety filter in `local_inference.py` already does this for live chat).
+- Where it helped: questions about AfyaPlus processes (app menus, consent, CHPs, booking). The model learned the short, practical answer style, which raised ROUGE-L by 68%.
+- Where it hurt: questions that depend on one exact fact (opening hours, the name of a law). With only 160 training examples, the model learned the style better than the exact facts. When it was unsure, it filled the gap with a confident guess (hallucination).
+- Fixes for next time: more examples for each exact fact (hours, law names, phone numbers), a retrieval step (RAG) so facts come from the SOP instead of memory, and a check that adds the disclaimer to every answer (the safety filter in `local_inference.py` already does this for live chat).
